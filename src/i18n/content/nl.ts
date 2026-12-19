@@ -290,11 +290,13 @@ const nl: LocalizedContent = {
     ],
     screens: [
       "Waar ga je vandaag heen?",
-      "Drie looks om uit te kiezen",
+      "Elk stuk in de look",
       "Op een model, in 360°",
       "De week, gepland",
       "Een kast, op orde",
+      "De looks die je bewaarde",
       "Vrienden stemmen op de look",
+      "Vraag ShuStyle alles",
     ],
     steps: [
       {

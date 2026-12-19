@@ -29,11 +29,13 @@ export const shustyle = {
 
   screens: [
     { src: `${IMG}/home-en.webp`, caption: "Where are you going today?" },
-    { src: `${IMG}/look-en.webp`, caption: "Three looks to choose from" },
+    { src: `${IMG}/look-en.webp`, caption: "Every piece in the look" },
     { src: `${IMG}/model-en.webp`, caption: "On a model, in 360°" },
     { src: `${IMG}/week-en.webp`, caption: "The week, planned" },
     { src: `${IMG}/closet-en.webp`, caption: "A closet, sorted" },
+    { src: `${IMG}/saved-en.webp`, caption: "The looks you saved" },
     { src: `${IMG}/friends-en.webp`, caption: "Friends vote on the look" },
+    { src: `${IMG}/help-en.webp`, caption: "Ask ShuStyle anything" },
   ],
 
   compare: {

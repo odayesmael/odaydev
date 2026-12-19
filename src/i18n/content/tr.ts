@@ -286,11 +286,13 @@ const tr: LocalizedContent = {
     ],
     screens: [
       "Bugün nereye gidiyorsun?",
-      "Seçebileceğin üç kombin",
+      "Kombindeki her parça",
       "Manken üzerinde, 360°",
       "Hafta, planlandı",
       "Dolap, düzenlendi",
+      "Kaydettiğin kombinler",
       "Arkadaşlar kombine oy veriyor",
+      "ShuStyle'a her şeyi sor",
     ],
     steps: [
       {
