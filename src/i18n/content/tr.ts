@@ -280,7 +280,7 @@ const tr: LocalizedContent = {
       "Sahip olduğunuz kıyafetleri hava durumuna, etkinliğe ve tarzınıza uygun tam kombinlere dönüştüren, ardından manken üzerinde 360° gösteren bir iOS ve Android uygulaması. Uygulamayı baştan sona tasarlayıp geliştirdim, App Store'da yayınladım ve beş dilli web sitesini kurdum.",
     meta: [
       { label: "Rol", value: "Ürün tasarımı, uygulama geliştirme, web sitesi" },
-      { label: "Platformlar", value: "iOS · Android (yakında) · Web" },
+      { label: "Platformlar", value: "iOS · Android · Web" },
       { label: "Diller", value: "Arapça, İngilizce, Türkçe, Felemenkçe, Fransızca" },
       { label: "Model", value: "Uygulama içi aboneliklerle freemium" },
     ],
@@ -349,27 +349,29 @@ const tr: LocalizedContent = {
         note: "Kart gerekmez",
         items: [
           "Ayda 5 kombin fikri",
-          "Manken üzerinde 1 fotoğraf",
+          "Manken üzerinde 2 fotoğraf",
+          "2 × 360° görünüm",
           "Hava durumu ipuçları & parfüm",
           "Arkadaş oylaması",
         ],
       },
       {
-        note: "veya yılda $59,99",
+        note: "veya yılda $69,99",
         items: [
           "Ayda 30 kombin fikri",
-          "Manken üzerinde 10 fotoğraf",
+          "Manken üzerinde 25 fotoğraf",
+          "Ayda 8 × 360° görünüm",
           "Ayda 4 haftalık plan",
           "Kendin kombinle & akıllı alışveriş",
         ],
       },
       {
-        note: "veya yılda $119,99",
+        note: "veya yılda $134,99",
         items: [
           "Ayda 60 kombin fikri",
           "Manken üzerinde 40 fotoğraf",
+          "Ayda 20 × 360° görünüm",
           "Ayda 8 haftalık plan",
-          "360° görünümler",
         ],
       },
     ],

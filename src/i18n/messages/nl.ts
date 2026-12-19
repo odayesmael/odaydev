@@ -341,6 +341,7 @@ const nl: Messages = {
     eyebrow: "CASE STUDY · MOBIELE APP",
     titleAccent: "je AI-stylist.",
     download: "Download in de App Store",
+    downloadPlay: "Download in Google Play",
     visitSite: "Bekijk shustyle.app",
     problemLabel: "01 / HET PROBLEEM",
     problemTitle: ["Een volle kast, en", "niets om aan te trekken."],
@@ -352,6 +353,9 @@ const nl: Messages = {
     tryTitle: ["Zie het op een model,", "van alle kanten."],
     tryBody:
       "Met één tik wordt een flat-lay van je eigen kleding een realistische foto op een model, en daarna een 360°-weergave die je kunt ronddraaien. Maten in het profiel verfijnen het resultaat. Sleep de slider om te vergelijken.",
+    hijabBody:
+      "Hijab en abaya hebben een eigen plek in de kast, en het model draagt een hijab — een bedekte look wordt net zo zorgvuldig gestyled als elke andere.",
+    hijabLink: "Hijab-outfitplanner",
     flatLay: "Flat-lay",
     tryOn: "AI-paskamer",
     compareLabel: "Vergelijk de flat-lay met de AI-paskamer",
@@ -364,6 +368,7 @@ const nl: Messages = {
     modelTitle: ["Gratis beginnen,", "groeien met abonnementen."],
     modelBody:
       "Een freemiummodel met maand- en jaarabonnementen in de app, plus style points voor incidenteel extra gebruik. Prijzen in USD; de store toont de lokale prijs.",
+    viewPricing: "Alle pakketten en prijzen",
     siteLabel: "07 / DE WEBSITE",
     siteTitle: ["shustyle.app —", "de voordeur."],
     siteBody:

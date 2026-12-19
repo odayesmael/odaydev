@@ -340,6 +340,7 @@ const tr: Messages = {
     eyebrow: "VAKA ÇALIŞMASI · MOBİL UYGULAMA",
     titleAccent: "yapay zekâ stilistiniz.",
     download: "App Store'dan indir",
+    downloadPlay: "Google Play'den indir",
     visitSite: "shustyle.app'i ziyaret et",
     problemLabel: "01 / SORUN",
     problemTitle: ["Dolu bir dolap, ama", "giyecek hiçbir şey yok."],
@@ -351,6 +352,9 @@ const tr: Messages = {
     tryTitle: ["Bir manken üzerinde görün,", "her açıdan."],
     tryBody:
       "Tek dokunuşla kendi parçalarınızdan oluşan düzenleme, manken üzerinde gerçekçi bir fotoğrafa, ardından çevirebileceğiniz 360° bir görünüme dönüşür. Profildeki ölçüler sonucu iyileştirir. Karşılaştırmak için kaydırıcıyı sürükleyin.",
+    hijabBody:
+      "Başörtüsü ve abayanın dolapta kendi yeri var, manken de başörtüsü takıyor — tesettürlü bir kombin de diğerleri kadar özenle hazırlanıyor.",
+    hijabLink: "Tesettür kombin planlayıcı",
     flatLay: "Parçalar",
     tryOn: "YZ ile deneme",
     compareLabel: "Parçaları yapay zekâ denemesiyle karşılaştırın",
@@ -363,6 +367,7 @@ const tr: Messages = {
     modelTitle: ["Ücretsiz başla,", "aboneliklerle büyü."],
     modelBody:
       "Aylık ve yıllık uygulama içi aboneliklere sahip bir freemium modeli; ara sıra ek kullanım için stil puanları da alınabiliyor. Fiyatlar USD cinsinden; mağaza yerel fiyatı gösterir.",
+    viewPricing: "Tüm paketler ve fiyatlar",
     siteLabel: "07 / WEB SİTESİ",
     siteTitle: ["shustyle.app —", "ön kapı."],
     siteBody:

@@ -284,7 +284,7 @@ const nl: LocalizedContent = {
       "Een iOS- en Android-app die de kleding die je al hebt omzet in complete outfits — afgestemd op het weer, de gelegenheid en je stijl — en ze in 360° op een model laat zien. Ik ontwierp en bouwde de app van begin tot eind, bracht hem uit in de App Store en bouwde de website in vijf talen.",
     meta: [
       { label: "Rol", value: "Productontwerp, app-ontwikkeling, website" },
-      { label: "Platforms", value: "iOS · Android (binnenkort) · Web" },
+      { label: "Platforms", value: "iOS · Android · Web" },
       { label: "Talen", value: "Arabisch, Engels, Turks, Nederlands, Frans" },
       { label: "Model", value: "Freemium met in-app-abonnementen" },
     ],
@@ -353,27 +353,29 @@ const nl: LocalizedContent = {
         note: "Geen creditcard nodig",
         items: [
           "5 outfitideeën / maand",
-          "1 foto op een model",
+          "2 foto's op een model",
+          "2 × 360°-weergave",
           "Weertips & parfum",
           "Stemmen door vrienden",
         ],
       },
       {
-        note: "of $59,99 / jaar",
+        note: "of $69,99 / jaar",
         items: [
           "30 outfitideeën / maand",
-          "10 foto's op een model",
+          "25 foto's op een model",
+          "8 × 360°-weergave / maand",
           "4 weekplannen / maand",
           "Zelf stylen & slim winkelen",
         ],
       },
       {
-        note: "of $119,99 / jaar",
+        note: "of $134,99 / jaar",
         items: [
           "60 outfitideeën / maand",
           "40 foto's op een model",
+          "20 × 360°-weergave / maand",
           "8 weekplannen / maand",
-          "360°-weergaven",
         ],
       },
     ],

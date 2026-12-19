@@ -346,6 +346,7 @@ const en = {
     eyebrow: "CASE STUDY · MOBILE APP",
     titleAccent: "your AI stylist.",
     download: "Download on the App Store",
+    downloadPlay: "Get it on Google Play",
     visitSite: "Visit shustyle.app",
     problemLabel: "01 / THE PROBLEM",
     problemTitle: ["A full wardrobe, and", "nothing to wear."] as [string, string],
@@ -357,6 +358,9 @@ const en = {
     tryTitle: ["See it on a model,", "from every side."] as [string, string],
     tryBody:
       "One tap turns a flat-lay of the user's own pieces into a realistic photo on a model, then into a 360° view they can drag around. Measurements in the profile tune the result. Drag the slider to compare.",
+    hijabBody:
+      "Hijab and abaya have a place of their own in the closet, and the model wears a hijab — so a covered look is styled as carefully as any other.",
+    hijabLink: "Hijab outfit planner",
     flatLay: "Flat-lay",
     tryOn: "AI try-on",
     compareLabel: "Compare the flat-lay with the AI try-on",
@@ -369,6 +373,7 @@ const en = {
     modelTitle: ["Free to start,", "subscriptions to grow."] as [string, string],
     modelBody:
       "A freemium model with monthly and yearly in-app subscriptions, plus style-point top-ups for occasional extra use. Prices shown in USD; the store shows local pricing.",
+    viewPricing: "All plans and prices",
     siteLabel: "07 / THE WEBSITE",
     siteTitle: ["shustyle.app —", "the front door."] as [string, string],
     siteBody:

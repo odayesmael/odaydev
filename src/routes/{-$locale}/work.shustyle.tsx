@@ -24,6 +24,30 @@ import { breadcrumbs, localeLinks, localeMeta, ogImageMeta } from "@/i18n/seo";
 
 gsap.registerPlugin(ScrollTrigger);
 
+/** One subscription offer. Every price here is also shown on the page itself. */
+function offer(name: string, price: string, unit: "MON" | "ANN" | null) {
+  return {
+    "@type": "Offer",
+    name,
+    price,
+    priceCurrency: "USD",
+    url: base.pricing,
+    category: name,
+    ...(unit && {
+      priceSpecification: {
+        "@type": "UnitPriceSpecification",
+        price,
+        priceCurrency: "USD",
+        referenceQuantity: {
+          "@type": "QuantitativeValue",
+          value: 1,
+          unitCode: unit,
+        },
+      },
+    }),
+  };
+}
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
@@ -33,8 +57,14 @@ const jsonLd = {
   operatingSystem: "iOS, Android",
   applicationCategory: "LifestyleApplication",
   inLanguage: ["ar", "en", "tr", "nl", "fr"],
-  installUrl: base.appStore,
-  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+  installUrl: [base.appStore, base.googlePlay],
+  offers: [
+    offer("Free", "0", null),
+    offer("Premium monthly", "6.99", "MON"),
+    offer("Premium yearly", "69.99", "ANN"),
+    offer("Premium+ monthly", "12.99", "MON"),
+    offer("Premium+ yearly", "134.99", "ANN"),
+  ],
   author: { "@type": "Person", name: "Oday", url: SITE_URL },
 };
 
@@ -95,7 +125,9 @@ function ShuStyleCaseStudy() {
   const ref = useRef<HTMLDivElement>(null);
   const tt = useMessages();
   const t = tt.shustylePage;
-  const s = localizeShustyle(useLocale());
+  const locale = useLocale();
+  const s = localizeShustyle(locale);
+  const hijabUrl = locale === "ar" ? base.hijabAr : base.hijab;
 
   useEffect(() => {
     const root = ref.current!;
@@ -164,6 +196,9 @@ function ShuStyleCaseStudy() {
                 >
                   {t.download} <span aria-hidden>↗</span>
                 </a>
+                <a className="as-btn" href={s.googlePlay} target="_blank" rel="noopener noreferrer">
+                  {t.downloadPlay} <span aria-hidden>↗</span>
+                </a>
                 <a className="as-btn" href={s.site} target="_blank" rel="noopener noreferrer">
                   {t.visitSite} <span aria-hidden>↗</span>
                 </a>
@@ -225,6 +260,12 @@ function ShuStyleCaseStudy() {
                 {t.tryTitle[0]} <em>{t.tryTitle[1]}</em>
               </h2>
               <p className="cs-p cs-in">{t.tryBody}</p>
+              <p className="cs-p cs-in">
+                {t.hijabBody}{" "}
+                <a href={hijabUrl} target="_blank" rel="noopener noreferrer">
+                  {t.hijabLink} <span aria-hidden>↗</span>
+                </a>
+              </p>
             </div>
             <div className="cs-in">
               <Compare t={t} />
@@ -288,6 +329,14 @@ function ShuStyleCaseStudy() {
                 </div>
               ))}
             </div>
+            <a
+              className="as-btn cs-in cs-plans-link"
+              href={s.pricing}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t.viewPricing} <span aria-hidden>↗</span>
+            </a>
           </section>
 
           {/* ---------- Website + privacy ---------- */}

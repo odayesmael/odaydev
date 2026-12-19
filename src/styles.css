@@ -2526,6 +2526,17 @@ a.cta-detail:hover {
   gap: 16px;
   margin-top: 20px;
 }
+.cs-plans-link {
+  margin-top: 20px;
+}
+.cs-p a {
+  color: var(--green-bright);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cs-p a:hover {
+  text-decoration-thickness: 2px;
+}
 .cs-plan.is-hl {
   border-color: var(--green-bright);
   box-shadow: 0 0 0 1px rgba(74, 222, 128, 0.3), 0 30px 70px -30px rgba(74, 222, 128, 0.35);
@@ -3020,6 +3031,8 @@ html[lang="ar"] .pr-domain { font-family: "Archivo Variable", sans-serif; }
 [dir="rtl"] .cs-compare,
 [dir="rtl"] .logo,
 [dir="rtl"] .sk-chips { direction: ltr; }
+/* Prices stay left-to-right so "$6.99/mo" isn't reordered by the bidi algorithm. */
+[dir="rtl"] .cs-plan-price { direction: ltr; unicode-bidi: isolate; text-align: right; }
 [dir="rtl"] .logo { flex-direction: row; }
 .bottom-nav button { white-space: nowrap; }
 
